@@ -1,49 +1,27 @@
 <details>
-<summary>📝 가이드라인</summary>
+  <summary><strong>🚀 프로젝트 가이드</strong></summary>
 
-* [[Guidelines/Persona          | 페르소나 정의]]
-* [[Guidelines/BranchStrategy   | 브랜치 전략]]
-* [[Guidelines/TechStack        | 기술 스택 선정]]
-* [[Guidelines/CodeReview       | 코드 리뷰 규칙]]
+  - [브랜치 전략](https://github.com/woowacourse-teams/2025-bether/wiki/%EA%B9%83-%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5)
 
 </details>
 
 <details>
-<summary>🎨 Frontend</summary>
+  <summary><strong>💻 개발</strong></summary>
 
-* [[Frontend/Setup          | 프로젝트 초기 설정]]
-* [[Frontend/Architecture   | 아키텍처 개요]]
-* [[Frontend/StyleGuide     | 스타일 가이드]]
-* [[Frontend/Deployment     | 배포 파이프라인]]
+  - **🎨 Frontend**
 
-</details>
-
-<details>
-<summary>🐞 FE-트러블슈팅</summary>
-
-* [[Troubleshooting/BuildErrors   | 빌드 오류 해결]]
-* [[Troubleshooting/DBConnection  | DB 연결 문제]]
-* [[Troubleshooting/DockerIssues  | Docker 이슈]]
-* [[Troubleshooting/Performance   | 성능 문제]]
+  - **🛠️ Backend**
+    - [기술 스택 선정](https://github.com/woowacourse-teams/2025-bether/wiki/%5BBE%5D--%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D-%EC%84%A0%EC%A0%95)
+    - [코드 컨벤션](https://github.com/woowacourse-teams/2025-bether/wiki/%5BBE%5D-%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 </details>
 
 <details>
-<summary>🛠️ Backend</summary>
+  <summary><strong>🐞 트러블슈팅</strong></summary>
 
-* [[Backend/Setup           | 프로젝트 초기 설정]]
-* [[Backend/Architecture    | 아키텍처 개요]]
-* [[Backend/Database        | DB 설계 가이드]]
-* [[Backend/Deployment      | 배포 파이프라인]]
+  - **🎨 Frontend**
 
-</details>
-
-<details>
-<summary>🐞 BE-트러블슈팅</summary>
-
-* [[Troubleshooting/BuildErrors   | 빌드 오류 해결]]
-* [[Troubleshooting/DBConnection  | DB 연결 문제]]
-* [[Troubleshooting/DockerIssues  | Docker 이슈]]
-* [[Troubleshooting/Performance   | 성능 문제]]
+  - **🛠️ Backend**
+    - [로컬, 도커 환경 변수 충돌 문제](https://github.com/woowacourse-teams/2025-bether/wiki/%5BBE%5D-%EB%A1%9C%EC%BB%AC,-%EB%8F%84%EC%BB%A4-%ED%99%98%EA%B2%BD-%EB%B3%80%EC%88%98-%EC%B6%A9%EB%8F%8C-%EB%AC%B8%EC%A0%9C)
 
 </details>
