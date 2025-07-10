@@ -3,7 +3,6 @@
 ## 1. 코드 포맷
 
 - **우아한 테크코스 코드 스타일**을 기준으로 포맷을 통일합니다.
-- [우테코 코드 스타일 설정 가이드](https://github.com/woowacourse/woowacourse-docs/blob/main/style/java-style-guide.md)
 - [우테코 코드 스타일 다운로드](https://github.com/woowacourse/woowacourse-docs/blob/main/styleguide/java/intellij-java-wooteco-style.xml)
 - [IntelliJ 코드 스타일 설정 가이드](https://velog.io/@rorror1/%EC%9A%B0%ED%85%8C%EC%BD%94-7%EA%B8%B0-IntelliJ-%EC%BD%94%EB%93%9C-%EC%8A%A4%ED%83%80%EC%9D%BC-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0)
 
