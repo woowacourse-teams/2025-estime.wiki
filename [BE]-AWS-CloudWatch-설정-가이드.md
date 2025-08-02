@@ -15,7 +15,7 @@ logging:
   file:
     # 로그 파일을 저장할 디렉터리 경로
     path: /app/logs
-    # name: /app/logs/{log 파일 이름} 형식으로 작성 가능. path와 같이 사용 불가
+    # name: /app/logs/{log 파일 이름} 형식으로 작성 가능. path와 병행 사용 불가(하나만 사용)
   # 파일에 출력할 로그 형식 지정
   pattern:
     file: "%d{yyyy-MM-dd HH:mm:ss.SSS} [%thread] %-5level %logger{36} - %msg%n"
