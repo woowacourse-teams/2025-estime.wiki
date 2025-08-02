@@ -53,7 +53,7 @@ log파일의 기본 파일명은 `spring.log` 로 설정됨. `application.yml`�
 
 AWS ClouwWatch를 구축하기 전에, EC2에 `AMI 권한 설정`이 필요함.
 
-### AMI 설정 경로
+### IAM 설정 경로
 
 ```
 작업할 EC2 인스턴스 메인 창 -> 작업 -> 보안 -> IAM 역할 수정 -> "ec2-cloudwatch-api" 선택
