@@ -51,7 +51,7 @@ log파일의 기본 파일명은 `spring.log` 로 설정됨. `application.yml`�
 
 # 2. AWS EC2 사전 설정 및 “CloudWatch Agent” 설치
 
-AWS ClouwWatch를 구축하기 전에, EC2에 `AMI 권한 설정`이 필요함.
+AWS ClouwWatch를 구축하기 전에, EC2에 `IAM 권한 설정`이 필요함.
 
 ### IAM 설정 경로
 
@@ -59,7 +59,7 @@ AWS ClouwWatch를 구축하기 전에, EC2에 `AMI 권한 설정`이 필요함.
 작업할 EC2 인스턴스 메인 창 -> 작업 -> 보안 -> IAM 역할 수정 -> "ec2-cloudwatch-api" 선택
 ```
 
-`AMI 권한` 설정 완료 후, 이제 `CloudWatch Agent` 설치를 진행해야 함.
+`IAM 권한` 설정 완료 후, 이제 `CloudWatch Agent` 설치를 진행해야 함.
 
 - **CloudWatch Agent 란?**
     
