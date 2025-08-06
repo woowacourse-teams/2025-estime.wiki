@@ -14,6 +14,7 @@
     - [기술 스택 선정](https://github.com/woowacourse-teams/2025-bether/wiki/%5BBE%5D--%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D-%EC%84%A0%EC%A0%95)
     - [코드 컨벤션](https://github.com/woowacourse-teams/2025-bether/wiki/%5BBE%5D-%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
     - [AWS CloudWatch 설정 가이드](https://github.com/woowacourse-teams/2025-estime/wiki/%5BBE%5D-AWS-CloudWatch-%EC%84%A4%EC%A0%95-%EA%B0%80%EC%9D%B4%EB%93%9C)
+    - [AWS CloudWatch API 응답 속도 설정 가이드](https://github.com/woowacourse-teams/2025-estime/wiki/%5BBE%5D-AWS-CloudWatch-API-%EC%9D%91%EB%8B%B5-%EC%86%8D%EB%8F%84-%EC%84%A4%EC%A0%95-%EA%B0%80%EC%9D%B4%EB%93%9C)
 
 
 </details>
