@@ -45,7 +45,7 @@ log파일의 기본 파일명은 `spring.log` 로 설정됨. `application.yml`�
 | --- | --- |
 | 로컬 | 2025-estime/logs/spring.log |
 | docker 컨테이너 | /app/logs/spring.log |
-| ec2 | /home/ubuntu/actions-runner/_work/2025-estime/2025-estime/logs/spring.log |
+| ec2 | /app/logs/spring.log |
 
 ---
 
