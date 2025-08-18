@@ -41,6 +41,22 @@ server {
 
 - location 블록에 정규식을 사용하여 `/api, /docs, /swagger-ui, /v3/api-docs`  로 시작하는 URL 외에는 모두 404를 return 할 수 있다.
 
+# 4. nginx config 파일 검증 및 reload
+
+위 작업을 완료하였으면 config 파일에 오류가 없는지 검증하고 reload 과정을 수행해야 한다.
+
+### nginx config 파일 검증
+
+```bash
+sudo nginx -t
+```
+
+### nginx reload 실행
+
+```bash
+sudo systemctl reload nginx
+```
+
 ## 주의 사항
 
 - `location /` 블록은 최하단에 위치해야 한다. 그렇지 않으면 먼저 실행되어 통과되어야 할 URL도 404로 return되기 때문이다.
