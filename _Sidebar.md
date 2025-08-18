@@ -15,6 +15,7 @@
     - [코드 컨벤션](https://github.com/woowacourse-teams/2025-bether/wiki/%5BBE%5D-%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
     - [AWS CloudWatch 설정 가이드](https://github.com/woowacourse-teams/2025-estime/wiki/%5BBE%5D-AWS-CloudWatch-%EC%84%A4%EC%A0%95-%EA%B0%80%EC%9D%B4%EB%93%9C)
     - [AWS CloudWatch API 응답 속도 설정 가이드](https://github.com/woowacourse-teams/2025-estime/wiki/%5BBE%5D-AWS-CloudWatch-API-%EC%9D%91%EB%8B%B5-%EC%86%8D%EB%8F%84-%EC%84%A4%EC%A0%95-%EA%B0%80%EC%9D%B4%EB%93%9C)
+    - [Nginx URL 화이트 리스트 추가 가이드](https://github.com/woowacourse-teams/2025-estime/wiki/Nginx-URL-%ED%99%94%EC%9D%B4%ED%8A%B8-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%B6%94%EA%B0%80-%EA%B0%80%EC%9D%B4%EB%93%9C)
 
 
 </details>
