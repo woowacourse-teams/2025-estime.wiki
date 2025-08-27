@@ -83,7 +83,7 @@ GET /v1/public/weekly-time-stats?windowDays=30&topN=3&category=여가
 ## 응답 예시
 ```json
 {
-  "tz": "Asia/Seoul",
+  "timeZone": "Asia/Seoul",
   "timeframe": { "start": "2025-07-20", "end": "2025-08-20" },
   "category": "여가",
   "top": [
