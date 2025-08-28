@@ -84,12 +84,40 @@ GET /v1/public/weekly-time-stats?windowDays=30&topN=3&category=여가
 ```json
 {
   "timeZone": "Asia/Seoul",
-  "timeframe": { "start": "2025-07-20", "end": "2025-08-20" },
-  "category": "여가",
-  "top": [
-    { "dayOfWeek": "금", "time": "19:00", "count": 18340 },
-    { "dayOfWeek": "수", "time": "20:00", "count": 17510 },
-    { "dayOfWeek": "화", "time": "18:30", "count": 17022 }
+  "timeframe": { "start": "2025-07-29", "end": "2025-08-29" },
+  "results": [
+    {
+      "category": "업무·학습",
+      "top": [
+        { "dayOfWeek": "수", "time": "10:00", "count": 15210 },
+        { "dayOfWeek": "화", "time": "09:30", "count": 14655 },
+        { "dayOfWeek": "목", "time": "14:00", "count": 14220 }
+      ]
+    },
+    {
+      "category": "여가·오락",
+      "top": [
+        { "dayOfWeek": "금", "time": "19:00", "count": 18340 },
+        { "dayOfWeek": "토", "time": "18:30", "count": 17680 },
+        { "dayOfWeek": "수", "time": "20:00", "count": 17510 }
+      ]
+    },
+    {
+      "category": "모임·교류",
+      "top": [
+        { "dayOfWeek": "금", "time": "19:30", "count": 13240 },
+        { "dayOfWeek": "목", "time": "19:00", "count": 12980 },
+        { "dayOfWeek": "토", "time": "18:00", "count": 12510 }
+      ]
+    },
+    {
+      "category": "기타",
+      "top": [
+        { "dayOfWeek": "일", "time": "21:00", "count": 4020 },
+        { "dayOfWeek": "월", "time": "22:00", "count": 3965 },
+        { "dayOfWeek": "화", "time": "06:30", "count": 3820 }
+      ]
+    }
   ]
 }
 ```
