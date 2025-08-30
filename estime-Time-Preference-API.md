@@ -15,14 +15,14 @@
 ## 데이터 형식
 - **dayOfWeek**: 요일 (`{"월","화","수","목","금","토","일"}`)
 - **time**: `"HH:mm"` 포맷 (예: `"09:00"`, `"18:30"`)
-- **count**: 해당 요일/시간대의 집계된 참여 횟수  
-- **category**: 방 제목 기반 대분류 (AI 분류 결과)
+- **count**: 해당 요일, 시간대의 집계된 참여 횟수  
+- **category**: 방 제목 기반 대분류
 
 ---
 
 ## 카테고리 체계 (파이프라인)
 
-방 제목을 기반으로 **대분류**를 자동 분류한다.  
+방 제목을 기반으로 대분류를 자동 분류한다.  
 대분류는 다음 4개로 고정한다.
 
 - **업무 (Work & Study)**: 회의, 스터디, 세미나, 프로젝트 …
@@ -36,12 +36,13 @@
 1) **수집**  
    - 방 생성/수정 시 `title`(최대 30자)을 캡처한다.
 
-2) **AI 분류 (Gemini)**  
-   - 캡처된 `title`을 Gemini API에 그대로 전달.  
+2) **카테고리 분류**  
+   - 캡처된 `title`로 분류
+     - java or gemini API
    - **4대분류 중 1개**로 결과 반환.
 
 3) **저장**  
-   - `category`, `classified_at` 등 최소한의 메타데이터만 저장한다.
+   - `category` 등 최소한의 메타데이터만 저장한다.
 
 4) **집계 및 제공**  
    - 카테고리별 집계를 수행한다.  
@@ -66,18 +67,19 @@
 
 ## 엔드포인트
 
-GET /v1/public/weekly-time-stats
+GET /api/v1/time-preferences
 
 ### Query Parameters
 - **windowDays** : 집계 일수 (기본값 30, 최소 1일 이상)  
 - **topN** : 상위 개수 (기본값 3)
-- **category** : 카테고리 (복수 선택 가능) (업무 / 여가 / 모임 / 기타) (기본값: 전체)
+- **categories** : 카테고리 (복수 선택 가능) (업무 / 여가 / 모임 / 기타) (기본값: 전체)
 
 ---
 
 ## 요청 예시
 
-GET /v1/public/weekly-time-stats?windowDays=30&topN=3&category=여가
+GET /v1/public/weekly-time-stats?windowDays=30&topN=3&categories=여가·오락&categories=모임·교류
+
 ---
 
 ## 응답 예시
