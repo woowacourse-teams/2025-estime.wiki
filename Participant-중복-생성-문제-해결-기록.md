@@ -192,7 +192,37 @@ DB participant 테이블에 (room_id, name) 다중 열 유니크 제약 조건�
     	2025-10-28 15:38:23.498	
     2025-10-28T15:38:23.429+09:00 ERROR 1 --- [http-nio-8080-exec-1] o.h.engine.jdbc.spi.SqlExceptionHelper   : Deadlock found when trying to get lock; try restarting transaction
     ```
+- 왜 데드락이 발생하였는가?
+    - 두 트랜잭션이 동일한 유니크 인덱스 키(`room_id=78, name=dupl1`)에 INSERT 시도
+    - 각각 인덱스 페이지에 **Gap Lock + X락**을 선점
+    - 서로가 삽입을 완료하려면 **Insert Intention Lock**을 추가로 얻어야 하는데, 상대방이 이미 Gap Lock을 잡고 있어 불가능
+    - 양쪽이 동시에 대기 → **Deadlock**
+    - InnoDB는 교착을 감지하고 트랜잭션 (2)를 롤백시켜 데드락 해소
     
+    ### 트랜잭션 별 데드락 flow
+    
+    ```
+    트랜잭션 (1)                             트랜잭션 (2)
+         |                                        |
+         | INSERT dupl1                           | INSERT dupl1
+         |--------------------------------------->|
+         |                                        |
+         |---[갭락 + X락 획득]------------------> |  (동일 인덱스 구간)
+         |                                        |
+         | 대기: insert intention lock            |---[갭락 + X락 획득]---
+         | (2)가 점유한 영역 필요                 |                     |
+         |                                        | 대기: insert intention lock
+         |                                        | (1)이 점유한 영역 필요
+         |                                        |
+         |<----------- 교착상태 (서로 대기) ------|
+         |
+         | InnoDB Deadlock Detector 동작
+         | → 트랜잭션 (2) 롤백 결정
+         |                                        X  (ROLLBACK)
+         |
+         | 트랜잭션 (1) INSERT 성공
+    
+    ```
 
 ---
 
