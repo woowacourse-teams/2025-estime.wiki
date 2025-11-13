@@ -1,0 +1,13 @@
+- **폴더명**: `camelCase`
+- **파일명**
+    - **컴포넌트 :** `Pascalcase`
+    - **유틸 :** `camelCase`
+    - **타입** : `camelCase`
+    - **상수** : `camelCase`
+- **타입**: `PascalCase`
+    - 타입명 뒤에는 ‘type’ 붙이지 않음
+- **상수**: `UPPER_CASE`
+
+- 타입의 위치는?
+    - 컴포넌트의 props 타입 → 컴포넌트 파일 내에
+    - 서버나 util 타입 → type 파일
