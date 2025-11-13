@@ -1,7 +1,10 @@
 <details>
+
   <summary><strong>🚀 프로젝트 가이드</strong></summary>
 
-  - [브랜치 전략](https://github.com/woowacourse-teams/2025-bether/wiki/%EA%B9%83-%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5)
+  - [브랜치 전략](https://github.com/woowacourse-teams/2025-estime/wiki/%5B%EA%B3%B5%ED%86%B5%5D-%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5)
+  - [커밋 컨벤션](https://github.com/woowacourse-teams/2025-estime/wiki/%5B%EA%B3%B5%ED%86%B5%5D-%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98)
+
 
 </details>
 
@@ -9,6 +12,13 @@
   <summary><strong>💻 개발</strong></summary>
 
   - **🎨 Frontend**
+    - [기술 스택 선정](https://github.com/woowacourse-teams/2025-estime/wiki/%5BFE%5D-%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D-%EC%84%A0%EC%A0%95)
+    - [플랫폼 및 환경 정의](https://github.com/woowacourse-teams/2025-estime/wiki/%5BFE%5D-%ED%94%8C%EB%9E%AB%ED%8F%BC-%EB%B0%8F-%ED%99%98%EA%B2%BD-%EC%A0%95%EC%9D%98)
+    - [네이밍 룰](https://github.com/woowacourse-teams/2025-estime/wiki/%5BFE%5D-%EB%84%A4%EC%9D%B4%EB%B0%8D-%EB%A3%B0)
+    - [컬러 팔레트](https://github.com/woowacourse-teams/2025-estime/wiki/%5BFE%5D-%EC%BB%AC%EB%9F%AC%ED%8C%94%EB%A0%88%ED%8A%B8)
+    - [우리 팀 서비스의 TS 활용 경험](https://github.com/woowacourse-teams/2025-estime/wiki/%5BFE%5D-%EC%9A%B0%EB%A6%AC-%ED%8C%80-%EC%84%9C%EB%B9%84%EC%8A%A4%EC%9D%98-TS-%ED%99%9C%EC%9A%A9-%EA%B2%BD%ED%97%98)
+    - [CI/CD](https://github.com/woowacourse-teams/2025-estime/wiki/%5BFE%5D-CI&CD)
+    - [AWS 배포환경 세팅](https://github.com/woowacourse-teams/2025-estime/wiki/%5BFE%5D-AWS-%EB%B0%B0%ED%8F%AC%ED%99%98%EA%B2%BD-%EC%84%B8%ED%8C%85)
 
   - **🛠️ Backend**
     - [기술 스택 선정](https://github.com/woowacourse-teams/2025-bether/wiki/%5BBE%5D--%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D-%EC%84%A0%EC%A0%95)
