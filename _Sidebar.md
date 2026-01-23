@@ -40,5 +40,5 @@
     - [로컬, 도커 환경 변수 충돌 문제](https://github.com/woowacourse-teams/2025-bether/wiki/%5BBE%5D-%EB%A1%9C%EC%BB%AC,-%EB%8F%84%EC%BB%A4-%ED%99%98%EA%B2%BD-%EB%B3%80%EC%88%98-%EC%B6%A9%EB%8F%8C-%EB%AC%B8%EC%A0%9C)
     - [Participant 중복 생성 문제](https://github.com/woowacourse-teams/2025-estime/wiki/Participant-%EC%A4%91%EB%B3%B5-%EC%83%9D%EC%84%B1-%EB%AC%B8%EC%A0%9C-%ED%95%B4%EA%B2%B0-%EA%B8%B0%EB%A1%9D)
     - [Room & Vote Batch INSERT 성능 최적화 및 N + 1 문제 해결](https://github.com/woowacourse-teams/2025-estime/wiki/Room-&-Vote-Batch-INSERT-%EC%84%B1%EB%8A%A5-%EC%B5%9C%EC%A0%81%ED%99%94-%EB%B0%8F-N-plus-1-%EB%AC%B8%EC%A0%9C-%ED%95%B4%EA%B2%B0)
-
+    - [응답 크기 최적화가 네트워크에 실제로 이점이 있는가?](https://github.com/woowacourse-teams/2025-estime/wiki/%EC%9D%91%EB%8B%B5-%ED%81%AC%EA%B8%B0-%EC%B5%9C%EC%A0%81%ED%99%94(%EB%8F%84%EB%A9%94%EC%9D%B8-%ED%91%9C%ED%98%84-%EC%B5%9C%EC%A0%81%ED%99%94---%EC%A0%84%EC%86%A1-%EB%A0%88%EB%B2%A8-%EC%95%95%EC%B6%95)%EA%B0%80-%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC%EC%97%90-%EC%8B%A4%EC%A0%9C%EB%A1%9C-%EC%9D%B4%EC%A0%90%EC%9D%B4-%EC%9E%88%EB%8A%94%EA%B0%80%3F)
 </details>
